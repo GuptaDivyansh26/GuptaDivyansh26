@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**GuptaDivyansh26/GuptaDivyansh26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Who am I?
+I'm Divyansh, a Computer Science student and aspiring software developer passionate about building practical web applications and exploring modern technologies.
 
-Here are some ideas to get you started:
+### 🚀 What am I currently working on?
+- Full stack web development projects
+- Improving backend development and scalable system design
+- Strengthening problem solving and DSA skills
+- Exploring React and modern JavaScript ecosystems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What tools do I use?
+- Languages: JavaScript, C++, Python, SQL
+- Frontend: HTML, CSS, React, Tailwind CSS, Vite
+- Backend: Node.js, Express.js
+- Database: MongoDB, MySQL
+- Tools: Git, GitHub, VS Code, Postman
+
+### 📫 How to reach me?
+- Email: [mailto:guptadivyansh357@gmail.com]
+- LinkedIn: [https://www.linkedin.com/in/guptadivyansh26/]
