@@ -13,7 +13,7 @@ I'm Divyansh, a Computer Science student and aspiring software developer passion
 - Languages: JavaScript, C++, Python, SQL
 - Frontend: HTML, CSS, React, Tailwind CSS, Vite
 - Backend: Node.js, Express.js
-- Database: MongoDB, MySQL
+- Database: MongoDB, MySQL, PostgreSQL
 - Tools: Git, GitHub, VS Code, Postman
 
 ### 📫 Connect With Me
